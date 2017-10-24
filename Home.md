@@ -4,7 +4,7 @@
 **FlowEngine** is a visualization development kit for developing HTML5 & Javascript based visualizable projcets.
 
 ## What FlowEngine can do?
-Anything that contains flow, like an image editor.
+For Industry, Economy, Transportation, Media and anything that contains flow, like an image editor.
 [[https://github.com/NORYOM/FE-Dev/blob/master/img/FE-Img.png|alt=Amazing FlowEngine]]
 
 ## Download FlowEngine
